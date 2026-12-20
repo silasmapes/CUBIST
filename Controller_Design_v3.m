@@ -276,7 +276,7 @@ plot(t_lin, u_lin, t_nl, u_nl, '--'); grid on
 ylabel('\tau_m [N m]'); xlabel('Time [s]')
 
 
-Every
+
 %% ----- Function: Linear Simulation ----- %%
 
 % Motor saturation isn't currently included in linear model
