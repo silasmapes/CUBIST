@@ -6,4 +6,4 @@ I've started by learning about control theory from Steven Brunton's [Control Boo
 
 v1 - Continuous LQR controller and nonlinear simulation assuming the full state is known.\
 v2 - Continuous LQR controller and nonlinear simulation with theta estimated using a complimentary filter (with a typical sensor uncertainity).\
-v3 - Discrete LQR controller and nonlinear simulation.\
+v3 - Discrete LQR controller and nonlinear simulation.
